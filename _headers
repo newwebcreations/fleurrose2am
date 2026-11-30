@@ -2,7 +2,9 @@
   X-Robots-Tag: index, follow, max-image-preview:large
 
 /legal
+  ! X-Robots-Tag
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
 
 /legal.html
+  ! X-Robots-Tag
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
