@@ -1,0 +1,613 @@
+[
+    {
+        "code":  "FR-PH-01",
+        "slug":  "twice-upon-a-time",
+        "file":  "FR-PH-01_twice-upon-a-time.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-01_twice-upon-a-time.jpg",
+        "title":  "TWICE UPON A TIME",
+        "r":  [
+                  16,
+                  9
+              ],
+        "ratio":  "16/9",
+        "px":  3072,
+        "date":  "11.11.2008",
+        "alt":  "Twin girls in white áo dài riding bicycles side by side, Saigon, 2008",
+        "en":  "I photographed them together.\nOnly years later did I realise they were twins.\nSometimes a photograph knows something before the person who made it does.",
+        "fr":  "Je les ai photographiées ensemble.\nCe n’est que des années plus tard que j’ai compris qu’elles étaient jumelles.\nParfois, une photographie sait quelque chose avant celui qui l’a prise.",
+        "note":  "Original P1080962, 3072 × 1728, déjà en N\u0026B. Vérifier l’horizon (≈ 1°) avant tirage.",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-00",
+        "slug":  "saigonese-motorbike-fever",
+        "file":  "FR-PH-00_saigonese-motorbike-fever.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-00_saigonese-motorbike-fever.jpg",
+        "title":  "SAIGONESE MOTORBIKE FEVER",
+        "r":  [
+                  16,
+                  9
+              ],
+        "ratio":  "16/9",
+        "px":  3072,
+        "date":  "13.11.2008",
+        "alt":  "Saigon traffic at night, a river of motorbikes in motion, 2008",
+        "award":  true,
+        "en":  "Thousands of engines, all going somewhere at once.\nI stood still on the corner and let the city pour past me.",
+        "fr":  "Des milliers de moteurs, tous pressés d’aller quelque part.\nJe suis resté immobile au coin de la rue, et j’ai laissé la ville couler devant moi.",
+        "note":  "Readers’ Choice, Bat Carré, 2014 — seule distinction affichée, déjà vérifiée. Original P1090113.",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-23",
+        "slug":  "the-world-can-wait",
+        "file":  "FR-PH-23_the-world-can-wait.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-23_the-world-can-wait.jpg",
+        "title":  "THE WORLD CAN WAIT",
+        "r":  [
+                  4,
+                  3
+              ],
+        "ratio":  "4/3",
+        "px":  2816,
+        "date":  "2008",
+        "alt":  "A man asleep stretched out on his motorbike against a grey metal wall, traffic passing behind, Saigon, 2008",
+        "en":  "His motorbike was his bed, the handlebars his pillow.\nBehind him, the city kept rushing past.\nHe had decided it could wait.",
+        "fr":  "Sa moto était son lit, le guidon son oreiller.\nDerrière lui, la ville continuait de filer.\nIl avait décidé qu’elle pouvait attendre.",
+        "note":  "Pièce maîtresse : aussi dans l’exposition (série SIESTA) — même édition des deux côtés. Date EXIF exacte à lire sur P1090219 (affichée « 2008 » en attendant).",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-04",
+        "slug":  "the-city-rests-where-it-can",
+        "file":  "FR-PH-04_the-city-rests-where-it-can.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-04_the-city-rests-where-it-can.jpg",
+        "title":  "THE CITY RESTS WHERE IT CAN",
+        "r":  [
+                  16,
+                  9
+              ],
+        "ratio":  "16/9",
+        "px":  3072,
+        "date":  "09.11.2008",
+        "alt":  "A man asleep across a row of parked scooters, Saigon, 2008",
+        "en":  "In a city that never seemed to stop, he found somewhere to be still.",
+        "fr":  "Dans une ville qui ne semblait jamais s’arrêter, il avait trouvé où rester immobile.",
+        "note":  "Original P1080827, 3072 × 1728. Rester en couleur. Venue de l’exposition (V6).",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-25",
+        "slug":  "the-wall-holds-us-up",
+        "file":  "FR-PH-25_the-wall-holds-us-up.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-25_the-wall-holds-us-up.jpg",
+        "title":  "THE WALL HOLDS US UP",
+        "r":  [
+                  16,
+                  9
+              ],
+        "ratio":  "16/9",
+        "px":  3072,
+        "date":  "11.11.2008",
+        "alt":  "Workers resting barefoot along a brick wall, one in a hard hat, black and white, Saigon, 2008",
+        "en":  "Midday. Nobody had planned to stop together.\nThe wall did it for them.\nOne of them looked up and laughed.",
+        "fr":  "Midi. Personne n’avait prévu de s’arrêter ensemble.\nLe mur l’a fait pour eux.\nL’un d’eux a levé les yeux et a ri.",
+        "note":  "Original P1090005, 3072 × 1728 (P1090006 écartée). Venue de l’exposition (V6).",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-03",
+        "slug":  "the-women-who-were-there",
+        "file":  "FR-PH-03_the-women-who-were-there.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-03_the-women-who-were-there.jpg",
+        "title":  "THE WOMEN WHO WERE THERE",
+        "r":  [
+                  9,
+                  16
+              ],
+        "ratio":  "9/16",
+        "px":  3072,
+        "date":  "09.11.2008",
+        "alt":  "Two women at the entrance of a small grocery shop, Saigon, 2008",
+        "en":  "I do not know their stories. But for one fraction of a second, our lives met.\nAnd all these years later, they are still here.",
+        "fr":  "Je ne connais pas leurs histoires. Mais pendant une fraction de seconde, nos vies se sont croisées.\nEt toutes ces années plus tard, elles sont toujours là.",
+        "note":  "Verticale. Dominante verte à neutraliser légèrement sur l’original, sans saturer.",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-21",
+        "slug":  "the-moment-between-moments",
+        "file":  "FR-PH-21_the-moment-between-moments.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-21_the-moment-between-moments.jpg",
+        "title":  "THE MOMENT BETWEEN MOMENTS",
+        "r":  [
+                  9,
+                  16
+              ],
+        "ratio":  "9/16",
+        "px":  3072,
+        "date":  "11.11.2008",
+        "alt":  "A white statue on a tall pedestal in a garden, a man standing small below it, black and white, Saigon, 2008",
+        "en":  "Nothing decisive happens here. Perhaps that is the moment.",
+        "fr":  "Rien de décisif ne se passe ici. C’est peut-être cela, l’instant.",
+        "note":  "Original P1080971, 1728 × 3072. Même jour que les jumelles. Lieu exact (Notre-Dame ?) à confirmer. Venue de l’exposition (V6).",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-26",
+        "slug":  "all-the-voices-of-the-street",
+        "file":  "FR-PH-26_all-the-voices-of-the-street.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-26_all-the-voices-of-the-street.jpg",
+        "title":  "ALL THE VOICES OF THE STREET",
+        "r":  [
+                  4,
+                  3
+              ],
+        "ratio":  "4/3",
+        "px":  2816,
+        "date":  "2008",
+        "alt":  "A utility pole at night buried in cables, car lights streaking past below, Saigon, 2008",
+        "en":  "Every call, every light, every voice of the street passed through this one pole.\nI could not hear any of it.\nI could see all of it.",
+        "fr":  "Chaque appel, chaque lumière, chaque voix de la rue passait par ce seul poteau.\nJe n’en entendais rien.\nJe voyais tout.",
+        "note":  "Original P1090190, 2816 × 2112. Date EXIF à lire. Venue de l’exposition (V6, ex-série FILS).",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-27",
+        "slug":  "seen-through-the-knot",
+        "file":  "FR-PH-27_seen-through-the-knot.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-27_seen-through-the-knot.jpg",
+        "title":  "SEEN THROUGH THE KNOT",
+        "r":  [
+                  4,
+                  3
+              ],
+        "ratio":  "4/3",
+        "px":  2816,
+        "date":  "2008",
+        "alt":  "A night street seen through a dense curtain of cables, passers-by blurred in the light, Saigon, 2008",
+        "en":  "I looked down at the street through the cables, the way you look through branches.\nLife was down there, tangled and bright.",
+        "fr":  "J’ai regardé la rue à travers les câbles, comme on regarde à travers des branches.\nLa vie était en bas, emmêlée et lumineuse.",
+        "note":  "Original P1090195, 2816 × 2112. Date EXIF à lire. Venue de l’exposition (V6, ex-série FILS).",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    },
+    {
+        "code":  "FR-PH-28",
+        "slug":  "someone-knows-which-one",
+        "file":  "FR-PH-28_someone-knows-which-one.jpg",
+        "src":  "img/photographs/edited/2400/FR-PH-28_someone-knows-which-one.jpg",
+        "title":  "SOMEONE KNOWS WHICH ONE",
+        "r":  [
+                  16,
+                  9
+              ],
+        "ratio":  "16/9",
+        "px":  3072,
+        "date":  "2008",
+        "alt":  "A worker on a bamboo ladder reaching into a huge tangle of black cables, pink flowers below, Saigon, 2008",
+        "en":  "Thousands of wires, and one man on a ladder.\nSomehow, he knew which one.",
+        "fr":  "Des milliers de fils, et un homme sur une échelle.\nIl savait, on ne sait comment, lequel était le bon.",
+        "note":  "Date EXIF à lire sur P1080893. Uniquement ici depuis la V6 de l’exposition.",
+        "editionMax":  30,
+        "tiers":  [
+                      {
+                          "price_eur":  450,
+                          "size_fr":  "30 cm (grand côté)",
+                          "price_fr":  "450 €",
+                          "size_en":  "30 cm (long side)",
+                          "key":  "intimate",
+                          "size_cm":  30,
+                          "label":  "INTIMATE",
+                          "price_en":  "450 €"
+                      },
+                      {
+                          "price_eur":  600,
+                          "size_fr":  "40 cm (grand côté)",
+                          "price_fr":  "600 €",
+                          "size_en":  "40 cm (long side)",
+                          "key":  "presence",
+                          "size_cm":  40,
+                          "label":  "PRESENCE",
+                          "price_en":  "600 €"
+                      },
+                      {
+                          "price_eur":  750,
+                          "size_fr":  "50 cm (grand côté)",
+                          "price_fr":  "750 €",
+                          "size_en":  "50 cm (long side)",
+                          "key":  "statement",
+                          "size_cm":  50,
+                          "label":  "STATEMENT",
+                          "price_en":  "750 €"
+                      },
+                      {
+                          "price_eur":  null,
+                          "size_fr":  "Sur mesure",
+                          "price_fr":  "Sur devis",
+                          "size_en":  "Custom",
+                          "key":  "monumental",
+                          "size_cm":  null,
+                          "label":  "MONUMENTAL",
+                          "price_en":  "On request"
+                      }
+                  ]
+    }
+]

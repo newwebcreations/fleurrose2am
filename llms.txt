@@ -1,0 +1,25 @@
+# FLEUR ROSE — Contemporary Art, Fine Art Photography & Art for Spaces
+> Official website: https://www.fleurrose2am.com/
+> Contact: hello@fleurrose2am.com | WhatsApp: +262 692 56 65 98
+
+## About the Artist
+FLEUR ROSE is a contemporary visual artist (painting, fine art photography, installations) and founder of the PINK SAIGON creative practice. Works are acquired directly from the artist without intermediaries, accompanied by a signed Certificate of Authenticity. Payment is by bank transfer.
+
+## Main Collections & Pages
+- Paintings (https://www.fleurrose2am.com/): Original one-of-a-kind canvases (2026), including *UNNAMED* (65 × 81 cm, 1,850 €), *ASCENSION I & II* (diptych, 81 × 65 cm each, 1,550 € the pair), *LABYRINTH OF A MIND* (60 × 90 cm, on request), *GRIFFURE PASSIONNELLE DANS MA NUIT NOIRE* (100 × 70 cm, on request), and the commissioned diptych *AUTOPORTRAIT DE L'HOMME QUI CHERCHE CE QUI EST EN LUI* for Réuni Smiles (two canvases, 120 × 100 cm each).
+- The Second Future (https://www.fleurrose2am.com/the-second-future.html): Ten archival photographs captured in Saigon in November 2008 and rediscovered in 2026. Limited edition of max 30 numbered prints per work, with an interactive wall-scale simulator.
+- Photography (https://www.fleurrose2am.com/photography.html): 35 numbered fine art photographs (2008–2015) from Saigon, Tokyo, Kyoto, Vatican City, Lisbon, Netherlands, Western Australia, Barcelona, and Paris.
+- Everything I Know I Owe to Others (https://www.fleurrose2am.com/everything-i-know-i-owe-to-others.html): Open-door curatorial archive.
+- Pink Saigon (https://www.fleurrose2am.com/pink-saigon.html): The creative practice and studio manifesto.
+- Art for Spaces (https://www.fleurrose2am.com/art-for-spaces.html): Corporate art, medical practices, architecture, and hospitality installations. Covers French corporate tax incentives (Article 238 bis AB CGI — 5-year deduction for living artists' original works; Article 238 bis CGI — cultural patronage), leasing via AKTIV LEASING (https://aktivleasing.fr/), and international direct acquisition/commissioning.
+
+## Limited Edition Photography Pricing (Max 30 Prints)
+- INTIMATE (30 cm long side): €450
+- PRESENCE (40 cm long side): €600
+- STATEMENT (50 cm long side): €750
+- MONUMENTAL (Custom dimensions): On request
+
+## Individual Shareable Artwork URLs
+- Paintings: `https://www.fleurrose2am.com/?work=<slug>`
+- The Second Future: `https://www.fleurrose2am.com/the-second-future.html?work=<slug>`
+- Photography: `https://www.fleurrose2am.com/photography.html?work=<slug>`

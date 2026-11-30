@@ -1,0 +1,268 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pink Saigon · Creative Practice &amp; Artistic Label · Fleur Rose</title>
+  <meta name="description" content="PINK SAIGON is the creative label and artistic practice founded by FLEUR ROSE in Ho Chi Minh City. Urban installations, objects, nomadic exhibitions.">
+  <link rel="canonical" href="https://www.fleurrose2am.com/pink-saigon.html">
+  
+  <meta property="og:site_name" content="PINK SAIGON">
+  <meta property="og:title" content="Pink Saigon · Creative Practice &amp; Artistic Label">
+  <meta property="og:description" content="Art to stay alive. Urban installations, objects, photography from Saigon.">
+  <meta property="og:url" content="https://www.fleurrose2am.com/pink-saigon.html">
+  <meta property="og:type" content="website">
+  
+  <meta name="theme-color" content="#08070A">
+  <link rel="preload" href="fonts/PressStart2P-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/VT323-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/PermanentMarker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Archivo-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Gaegu-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/JetBrainsMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css?v=14">
+</head>
+<body style="background:#08070A; color:#F2EEF0; font-family:'VT323',monospace;">
+
+  <div id="ps-boot-overlay" style="position:fixed; inset:0; z-index:120; background:#4F44D7; padding:clamp(12px, 3vw, 46px); box-sizing:border-box; transition:opacity 380ms linear;">
+    <div style="width:100%; height:100%; background:#483AAA; box-sizing:border-box; padding:clamp(14px, 3vw, 42px); overflow:hidden; position:relative;">
+      <pre id="ps-boot-text" style="margin:0; font-family:'VT323',monospace; font-size:clamp(16px, 2.2vw, 28px); line-height:1.25; color:#9A90E8; white-space:pre-wrap; word-break:break-word;"></pre>
+      <button type="button" id="ps-boot-skip" style="position:absolute; right:clamp(12px, 2.4vw, 28px); bottom:clamp(12px, 2.4vw, 28px); background:transparent; border:2px solid #9A90E8; color:#9A90E8; font-family:'Press Start 2P',monospace; font-size:11px; letter-spacing:0.12em; padding:12px 16px; cursor:pointer; min-height:44px;">SKIP</button>
+    </div>
+  </div>
+
+  <header class="fixed-nav" style="background:rgba(8,7,10,0.92); border-bottom:1px solid #2A1C24;">
+    <button type="button" id="menu-toggle" aria-haspopup="dialog" style="background:#08070A; border:0; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.14em; color:#F2EEF0; padding:8px 0;">
+      <span class="menu-bars-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span>FLEUR ROSE · <span style="border-bottom:2px solid #FF3E9A; padding-bottom:2px">INDEX</span>
+    </button>
+    <nav class="nav-desktop-links" aria-label="Primary navigation">
+      <a href="index.html#paintings">PAINTINGS</a>
+      <a href="the-second-future.html">THE SECOND FUTURE</a>
+      <a href="photography.html">PHOTOGRAPHY</a>
+      <a href="everything-i-know-i-owe-to-others.html">EVERYTHING I KNOW</a>
+      <a href="pink-saigon.html" class="active-page-link" style="color:#FF8FC7; border-color:#FF8FC7;">PINK SAIGON</a>
+      <a href="art-for-spaces.html">ART FOR SPACES</a>
+    </nav>
+    <div class="nav-right">
+      <span class="font-pixel nav-secondary" style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#FF3E9A;">PNKSGN</span>
+      <nav aria-label="Language selection" style="display:flex; gap:4px;">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="menu-overlay" class="menu-overlay" role="dialog" aria-modal="true" aria-label="Index">
+    <div style="display:flex; justify-content:space-between; align-items:center; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.14em; color:#8E8C86;">
+      <span>FLEUR ROSE · ART TO STAY ALIVE</span>
+      <button type="button" id="menu-close" style="background:none; border:0; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.14em; color:#F3F1EC; padding:12px 4px;">CLOSE ✕</button>
+    </div>
+    <ol style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:clamp(14px, 2.5vh, 26px);">
+      <li class="menu-item">
+        <a href="index.html" class="font-marker menu-link-main">PAINTINGS</a>
+        <span class="font-mono menu-link-sub">Selected works 2026</span>
+      </li>
+      <li class="menu-item">
+        <a href="the-second-future.html" class="font-marker menu-link-main">THE SECOND FUTURE</a>
+        <span class="font-mono menu-link-sub">Christmas Edition · Saigon</span>
+      </li>
+      <li class="menu-item">
+        <a href="photography.html" class="font-marker menu-link-main">PHOTOGRAPHY</a>
+        <span class="font-mono menu-link-sub">35 numbered works · 2008–2015</span>
+      </li>
+      <li class="menu-item">
+        <a href="everything-i-know-i-owe-to-others.html" class="font-marker menu-link-main">EVERYTHING I KNOW</a>
+        <span class="font-mono menu-link-sub">Open door archive · For curators</span>
+      </li>
+      <li class="menu-item">
+        <a href="pink-saigon.html" class="font-marker menu-link-main active-page-link" style="color:#FF8FC7; border-color:#FF8FC7;">PINK SAIGON</a>
+        <span class="font-mono menu-link-sub">The creative practice</span>
+      </li>
+      <li class="menu-item">
+        <a href="art-for-spaces.html" class="font-marker menu-link-main">ART FOR SPACES</a>
+        <span class="font-mono menu-link-sub">Art en entreprise &amp; fiscalité</span>
+      </li>
+      <li class="menu-item">
+        <a href="art-for-spaces.html" style="color:#8E8C86;">ART FOR SPACES</a>
+      <a href="dossier-portofolio-fleur-rose.html" target="_blank" rel="noopener" class="font-mono" style="font-size:13px; letter-spacing:0.14em; color:#C9C6BE; padding-top:16px;" data-i18n="nav.dossier">ARTIST PORTFOLIO</a>
+      </li>
+      <li class="menu-item">
+        <a href="legal.html" class="font-mono" style="font-size:13px; letter-spacing:0.14em; color:#8E8C86; padding-top:6px;">LEGAL NOTICE &amp; TERMS</a>
+      </li>
+    </ol>
+  </div>
+
+  <section style="min-height:92vh; box-sizing:border-box; padding:clamp(90px, 12vh, 140px) clamp(20px, 5vw, 72px) 60px; max-width:1240px; margin:0 auto; display:flex; flex-direction:column; justify-content:center; gap:clamp(20px, 3.5vh, 38px);">
+    <h1 style="margin:0; font-family:'Press Start 2P',monospace; font-size:clamp(24px, 5.2vw, 76px); line-height:1.32; letter-spacing:0.02em; color:#F2EEF0;">
+      PINK<br>SAIGON
+    </h1>
+    <div style="font-family:'VT323',monospace; font-size:clamp(22px, 2.4vw, 32px); line-height:1.45; color:#FF8FC7; letter-spacing:0.04em;">
+      <span data-i18n="pink_saigon.sys_online">SYSTEM ONLINE</span><br>
+      SAIGON / VIETNAM<br>
+      2026 &mdash;
+    </div>
+    <div style="font-family:'VT323',monospace; font-size:clamp(22px, 2.5vw, 34px); line-height:1.3; letter-spacing:0.04em; color:#F2EEF0; max-width:34ch;">
+      <span data-i18n="pink_saigon.man1">THIS IS A LIVING PROJECT.</span><br>
+      <span data-i18n="pink_saigon.man2">SAIGON IS THE STUDIO.</span><br>
+      <span data-i18n="pink_saigon.man3">THE CITY IS THE GALLERY.</span><br>
+      <span style="color:#FF3E9A;" data-i18n="pink_saigon.man4">COME BACK. SOMETHING WILL HAVE CHANGED.</span>
+    </div>
+    <a href="#ps-index" style="font-family:'Press Start 2P',monospace; font-size:clamp(10px, 1.1vw, 13px); letter-spacing:0.16em; color:#FF3E9A; border:2px solid #FF3E9A; padding:16px 22px; align-self:flex-start; text-decoration:none; display:inline-flex; align-items:center; gap:10px;">
+      <span data-i18n="pink_saigon.enter">ENTER</span> <span style="font-family:'VT323',monospace; font-size:1.5em; line-height:1;">&rarr;</span>
+    </a>
+  </section>
+
+  <section style="padding:clamp(56px, 8vh, 100px) clamp(20px, 5vw, 72px); border-top:1px solid #2A1C24; max-width:1240px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:40px 56px;">
+    <div style="display:flex; flex-direction:column; gap:16px;">
+      <div style="font-family:'Press Start 2P',monospace; font-size:11px; letter-spacing:0.14em; color:#D46A93;" data-i18n="pink_saigon.p1k">[ 01 / WHAT IS THIS ]</div>
+      <p style="margin:0; font-family:'VT323',monospace; font-size:clamp(22px, 2.3vw, 30px); line-height:1.35; color:#F2EEF0;" data-i18n="pink_saigon.p1a">Not a brand. Not a gallery. An art project living inside Saigon.</p>
+      <p style="margin:0; font-family:'VT323',monospace; font-size:clamp(20px, 1.9vw, 25px); line-height:1.45; color:#FF8FC7;" data-i18n="pink_saigon.p1b">Ordinary objects are borrowed from the street, moved slightly, sometimes transformed, then put back into the real city.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:16px;">
+      <div style="font-family:'Press Start 2P',monospace; font-size:11px; letter-spacing:0.14em; color:#D46A93;" data-i18n="pink_saigon.p2k">[ 02 / METHOD ]</div>
+      <p style="margin:0; font-family:'Press Start 2P',monospace; font-size:clamp(16px, 2vw, 28px); line-height:1.45; color:#F2EEF0;"><span data-i18n="pink_saigon.p2a1">THE CITY</span><br><span data-i18n="pink_saigon.p2a2">IS THE</span><br><span data-i18n="pink_saigon.p2a3">STUDIO.</span></p>
+      <p style="margin:0; font-family:'VT323',monospace; font-size:clamp(20px, 1.9vw, 25px); line-height:1.45; color:#FF8FC7;" data-i18n="pink_saigon.p2b">Studio, material, set, gallery and character at the same time. Every intervention is photographed, filmed, written down.</p>
+    </div>
+  </section>
+
+  <section id="ps-index" style="padding:clamp(56px, 8vh, 100px) clamp(20px, 5vw, 72px) clamp(80px, 12vh, 140px); border-top:1px solid #2A1C24; max-width:1240px; margin:0 auto; display:flex; flex-direction:column; gap:28px;">
+    <div style="display:flex; flex-wrap:wrap; gap:12px 26px; align-items:baseline; justify-content:space-between; border-bottom:1px solid #2A1C24; padding-bottom:16px;">
+      <h2 style="margin:0; font-family:'Press Start 2P',monospace; font-size:clamp(14px, 1.6vw, 22px); letter-spacing:0.1em; color:#F2EEF0;">INDEX</h2>
+      <span style="font-family:'Press Start 2P',monospace; font-size:11px; letter-spacing:0.14em; color:#D46A93;" data-i18n="pink_saigon.entries">6 ENTRIES / SAIGON / 2026</span>
+    </div>
+
+    <div style="display:flex; flex-direction:column;">
+      <article style="display:flex; flex-wrap:wrap; gap:8px 20px; align-items:baseline; padding:20px 4px; border-bottom:1px solid #1C1318;">
+        <span style="font-family:'Press Start 2P',monospace; font-size:12px; color:#FF3E9A; letter-spacing:0.08em;">001</span>
+        <span style="font-family:'VT323',monospace; font-size:clamp(26px, 2.6vw, 34px); flex:1 1 220px; color:#F2EEF0;">SAY IT — <span style="color:#ACA6AE; font-size:0.82em;" data-i18n="pink_saigon.p001_desc">A rug, a parasol, two stools on the pavement.</span></span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#ACA6AE;" data-i18n="pink_saigon.t_inst_urb">URBAN INSTALLATION</span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#FF8FC7;" data-i18n="pink_saigon.st_dev">IN DEVELOPMENT</span>
+      </article>
+
+      <article style="display:flex; flex-wrap:wrap; gap:8px 20px; align-items:baseline; padding:20px 4px; border-bottom:1px solid #1C1318;">
+        <span style="font-family:'Press Start 2P',monospace; font-size:12px; color:#FF3E9A; letter-spacing:0.08em;">002</span>
+        <span style="font-family:'VT323',monospace; font-size:clamp(26px, 2.6vw, 34px); flex:1 1 220px; color:#F2EEF0;">100 STRANGERS — <span style="color:#ACA6AE; font-size:0.82em;" data-i18n="pink_saigon.p002_desc">One hundred people met on the street.</span></span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#ACA6AE;" data-i18n="pink_saigon.t_photo">PHOTOGRAPHY</span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#FF8FC7;" data-i18n="pink_saigon.st_idea">IDEA</span>
+      </article>
+
+      <article style="display:flex; flex-wrap:wrap; gap:8px 20px; align-items:baseline; padding:20px 4px; border-bottom:1px solid #1C1318;">
+        <span style="font-family:'Press Start 2P',monospace; font-size:12px; color:#FF3E9A; letter-spacing:0.08em;">003</span>
+        <span style="font-family:'VT323',monospace; font-size:clamp(26px, 2.6vw, 34px); flex:1 1 220px; color:#F2EEF0;">PINK STOOL — <span style="color:#ACA6AE; font-size:0.82em;" data-i18n="pink_saigon.p003_desc">The Vietnamese plastic stool becomes an icon.</span></span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#ACA6AE;" data-i18n="pink_saigon.t_sculp">SCULPTURE</span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#FF8FC7;" data-i18n="pink_saigon.st_proto">PROTOTYPE</span>
+      </article>
+
+      <article style="display:flex; flex-wrap:wrap; gap:8px 20px; align-items:baseline; padding:20px 4px; border-bottom:1px solid #1C1318;">
+        <span style="font-family:'Press Start 2P',monospace; font-size:12px; color:#FF3E9A; letter-spacing:0.08em;">004</span>
+        <span style="font-family:'VT323',monospace; font-size:clamp(26px, 2.6vw, 34px); flex:1 1 220px; color:#F2EEF0;">COLLECTION NOMADE — <span style="color:#ACA6AE; font-size:0.82em;" data-i18n="pink_saigon.p004_desc">Works in cafes, hotels and shared spaces.</span></span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#ACA6AE;" data-i18n="pink_saigon.t_nomad">NOMADIC EXHIBITION</span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#FF8FC7;" data-i18n="pink_saigon.st_dev">IN DEVELOPMENT</span>
+      </article>
+
+      <article style="display:flex; flex-wrap:wrap; gap:8px 20px; align-items:baseline; padding:20px 4px; border-bottom:1px solid #1C1318;">
+        <span style="font-family:'Press Start 2P',monospace; font-size:12px; color:#FF3E9A; letter-spacing:0.08em;">005</span>
+        <span style="font-family:'VT323',monospace; font-size:clamp(26px, 2.6vw, 34px); flex:1 1 220px; color:#F2EEF0;">CHEESECAKE ATM — <span style="color:#ACA6AE; font-size:0.82em;" data-i18n="pink_saigon.p005_desc">A retro-futuristic machine that gives you a cheesecake.</span></span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#ACA6AE;" data-i18n="pink_saigon.t_inst">INSTALLATION</span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#FF8FC7;" data-i18n="pink_saigon.st_idea">IDEA</span>
+      </article>
+
+      <article style="display:flex; flex-wrap:wrap; gap:8px 20px; align-items:baseline; padding:20px 4px; border-bottom:1px solid #1C1318;">
+        <span style="font-family:'Press Start 2P',monospace; font-size:12px; color:#FF3E9A; letter-spacing:0.08em;">014</span>
+        <span style="font-family:'VT323',monospace; font-size:clamp(26px, 2.6vw, 34px); flex:1 1 220px; color:#F2EEF0;">REMAIN FROM THE FUTURE 2 — <span style="color:#ACA6AE; font-size:0.82em;" data-i18n="pink_saigon.p014_desc">Life-size cut-outs placed back in the street.</span></span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#ACA6AE;" data-i18n="pink_saigon.t_inst">INSTALLATION</span>
+        <span style="font-family:'Press Start 2P',monospace; font-size:10px; letter-spacing:0.12em; color:#FF8FC7;" data-i18n="pink_saigon.st_dev">IN DEVELOPMENT</span>
+      </article>
+    </div>
+
+    <div style="margin-top:20px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:20px;">
+      <p style="margin:0; font-family:'VT323',monospace; font-size:22px; color:#ACA6AE; max-width:46ch;" data-i18n="pink_saigon.idx_note">Numbers are not chronological. Gaps are intentional — some entries are not public yet.</p>
+      <a href="mailto:hello@fleurrose2am.com?subject=Pink%20Saigon%20—%20Commission%20or%20Collaboration" style="font-family:'Press Start 2P',monospace; font-size:11px; letter-spacing:0.12em; color:#FF3E9A; border:2px solid #FF3E9A; padding:14px 20px; text-decoration:none;" data-i18n="pink_saigon.collaborate">COLLABORATE &rarr;</a>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid #2A1C24; padding:28px clamp(22px, 4vw, 64px) 40px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 32px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.12em; color:#8E8C86;">
+    <span>FLEUR ROSE · <a href="mailto:hello@fleurrose2am.com" style="color:#C9C6BE;">hello@fleurrose2am.com</a></span>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 20px;">
+      <a href="index.html" style="color:#8E8C86;">PAINTINGS</a>
+      <a href="the-second-future.html" style="color:#8E8C86;">THE SECOND FUTURE</a>
+      <a href="photography.html" style="color:#8E8C86;">PHOTOGRAPHY</a>
+      <a href="art-for-spaces.html" style="color:#8E8C86;">ART FOR SPACES</a>
+      <a href="dossier-portofolio-fleur-rose.html" target="_blank" rel="noopener" style="color:#C9C6BE;">PORTFOLIO</a>
+      <a href="legal.html" style="color:#8E8C86;">LEGAL NOTICE</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js?v=8"></script>
+  <script src="js/inquiry.js?v=14"></script>
+  <script src="js/main.js?v=11"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const overlay = document.getElementById('ps-boot-overlay');
+      const pre = document.getElementById('ps-boot-text');
+      const skipBtn = document.getElementById('ps-boot-skip');
+      if (!overlay || !pre) return;
+
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const bootLines = [
+        '    **** PINK SAIGON BASIC V2 ****',
+        '',
+        ' 64K RAM SYSTEM  38911 BASIC BYTES FREE',
+        '',
+        'READY.',
+        'LOAD"PNKSGN",8,1',
+        '',
+        'SEARCHING FOR PNKSGN',
+        'LOADING',
+        'READY.',
+        'RUN',
+        '',
+        'SYSTEM ONLINE',
+        'SAIGON / VIETNAM',
+        '',
+        'ART TO STAY ALIVE',
+        '',
+        'READY.'
+      ];
+
+      let done = false;
+      let timer = null;
+
+      function finishBoot() {
+        if (done) return;
+        done = true;
+        if (timer) clearTimeout(timer);
+        overlay.style.opacity = '0';
+        overlay.style.pointerEvents = 'none';
+        setTimeout(() => {
+          overlay.style.display = 'none';
+        }, 400);
+      }
+
+      if (reduce) {
+        overlay.style.display = 'none';
+        return;
+      }
+
+      if (skipBtn) skipBtn.addEventListener('click', finishBoot);
+      overlay.addEventListener('click', finishBoot);
+
+      const fullText = bootLines.join('\n');
+      let idx = 0;
+      function typeNext() {
+        if (done) return;
+        if (idx >= fullText.length) {
+          timer = setTimeout(finishBoot, 450);
+          return;
+        }
+        pre.textContent += fullText[idx++];
+        const ch = fullText[idx - 1];
+        const delay = ch === '\n' ? 45 : 9;
+        timer = setTimeout(typeNext, delay);
+      }
+
+      timer = setTimeout(typeNext, 180);
+    });
+  </script>
+</body>
+</html>

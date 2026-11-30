@@ -1,0 +1,43 @@
+User-agent: *
+Allow: /
+Disallow: /legal.html
+Disallow: /legal
+Disallow: /data/catalogue-export.csv
+
+User-agent: GPTBot
+Allow: /
+Disallow: /legal.html
+Disallow: /legal
+Disallow: /data/catalogue-export.csv
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /legal.html
+Disallow: /legal
+Disallow: /data/catalogue-export.csv
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /legal.html
+Disallow: /legal
+Disallow: /data/catalogue-export.csv
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /legal.html
+Disallow: /legal
+Disallow: /data/catalogue-export.csv
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /legal.html
+Disallow: /legal
+Disallow: /data/catalogue-export.csv
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /legal.html
+Disallow: /legal
+Disallow: /data/catalogue-export.csv
+
+Sitemap: https://www.fleurrose2am.com/sitemap.xml
