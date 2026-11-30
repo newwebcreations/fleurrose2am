@@ -203,11 +203,11 @@
       <button type="button" id="modal-close-btn" class="font-marker" style="background:none; border:0; color:#F3F1EC; font-size:clamp(18px, 2vw, 24px); border-bottom:4px solid #F3F1EC; cursor:pointer; align-self:flex-start; padding:8px 0; transform:rotate(-1.2deg);" data-i18n="home.back_wall">back to the wall</button>
       <div style="display:flex; flex-wrap:wrap; gap:clamp(28px, 5vw, 72px); align-items:flex-start;">
         <div style="flex:1 1 min(100%, 460px); min-width:min(100%, 280px);">
-          <div class="artwork-aspect-box" style="aspect-ratio:4/3;" id="modal-aspect-box">
+          <div class="artwork-aspect-box" style="aspect-ratio:4/3; cursor:zoom-in;" id="modal-aspect-box" onclick="window.Lightbox && window.Lightbox.open(document.getElementById('modal-img').src, document.getElementById('modal-title').textContent)">
             <img id="modal-img" src="" alt="" loading="lazy">
           </div>
           <div id="modal-room-box" style="margin-top:12px; display:none;">
-            <div class="artwork-aspect-box" style="aspect-ratio:3/2;">
+            <div class="artwork-aspect-box" style="aspect-ratio:3/2; cursor:zoom-in;" onclick="window.Lightbox && window.Lightbox.open(document.getElementById('modal-room-img').src, document.getElementById('modal-title').textContent + ' — In situ')">
               <img id="modal-room-img" src="" alt="In situ" loading="lazy">
             </div>
             <div class="font-mono" style="font-size:10.5px; letter-spacing:0.12em; color:#8E8C86; margin-top:6px;" data-i18n="home.in_situ">IN SITU</div>
@@ -272,6 +272,7 @@
   <script>
     let paintingsData = [];
     let activePaintingIdx = null;
+    let savedModalScrollY = 0;
     async function loadPaintings() {
       try {
         const res = await fetch('data/paintings.json');
@@ -339,6 +340,7 @@
     function openArtworkModal(idx, updateUrl = true) {
       const w = paintingsData[idx];
       if (!w) return;
+      savedModalScrollY = window.scrollY;
       activePaintingIdx = idx;
       const lang = window.I18N ? window.I18N.getLang() : 'en';
       const info = w[lang] || w.en;
@@ -411,6 +413,7 @@
       if (modal) modal.style.display = 'none';
       document.documentElement.classList.remove('modal-open');
       document.body.classList.remove('modal-open');
+      window.scrollTo(0, savedModalScrollY);
       const u = new URL(window.location.href);
       if (u.searchParams.has('work')) {
         u.searchParams.delete('work');

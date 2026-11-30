@@ -336,6 +336,51 @@ a[href^="mailto:"]:hover,
   transform: translateY(0);
 }
 
+.artwork-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 12000;
+  background: rgba(10, 10, 12, 0.97);
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px clamp(16px, 4vw, 48px) 24px;
+  box-sizing: border-box;
+}
+
+.artwork-lightbox.open {
+  display: flex;
+}
+
+.artwork-lightbox-img {
+  max-width: 100%;
+  max-height: calc(100vh - 110px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: auto;
+  display: block;
+  user-select: none;
+}
+
+.nav-back-btn {
+  background: none;
+  border: 1px solid #3A3A3F;
+  color: #C9C6BE;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  padding: 5px 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-back-btn:hover {
+  border-color: #FF8FC7;
+  color: #FF8FC7;
+}
+
 
 .artwork-aspect-box {
   position: relative;

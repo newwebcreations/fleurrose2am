@@ -213,7 +213,7 @@
       </div>
     </div>
     <div style="max-width:1200px; margin:0 auto; padding:24px clamp(20px, 4vw, 64px) 72px; display:flex; flex-direction:column; gap:32px;">
-      <div style="display:flex; justify-content:center; background:#17171A;">
+      <div style="display:flex; justify-content:center; background:#17171A; cursor:zoom-in;" onclick="window.Lightbox && window.Lightbox.open(document.getElementById('sf-modal-img').src, document.getElementById('sf-modal-title').textContent)">
         <img id="sf-modal-img" src="" alt="" style="display:block; max-width:100%; max-height:78vh; object-fit:contain;">
       </div>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:32px 56px; align-items:start;">
@@ -310,6 +310,7 @@
     let activeMockupIdx = 0;
     let activeModalIdx = 0;
     let activeTierKey = 'presence';
+    let savedSfScrollY = 0;
 
     const SF_TIERS = {
       intimate: { label: 'INTIMATE', cm: 30, price_en: '€450', price_fr: '450 €', size_en: '30 cm', size_fr: '30 cm' },
@@ -429,6 +430,7 @@
     }
 
     function openSfModal(idx, updateUrl = true) {
+      savedSfScrollY = window.scrollY;
       activeModalIdx = idx;
       renderSfModal(updateUrl);
       const modal = document.getElementById('sf-detail-modal');
@@ -444,6 +446,7 @@
       if (modal) modal.style.display = 'none';
       document.documentElement.classList.remove('modal-open');
       document.body.classList.remove('modal-open');
+      window.scrollTo(0, savedSfScrollY);
       const u = new URL(window.location.href);
       if (u.searchParams.has('work')) {
         u.searchParams.delete('work');
