@@ -3,10 +3,10 @@
         "n":  "01",
         "titre":  "AUTOPORTRAIT DE L’HOMME QUI CHERCHE CE QUI EST EN LUI",
         "annee":  "2026",
-        "ratio":  "1448/1086",
+        "ratio":  "1024/682",
         "st":  "com",
         "commission":  true,
-        "src":  "img/photographs/edited/paintings/autoportrait-in-situ.jpg",
+        "src":  "img/photographs/edited/paintings/autoportrait-reuni-smiles-2026.jpg",
         "room":  "",
         "en":  {
                    "tech":  "Diptych, two canvases · commission for Réuni Smiles",
@@ -15,7 +15,10 @@
                    "cadre":  "Dimensions of the canvases, excluding spacing and framing",
                    "envoi":  "Réuni Smiles",
                    "ship":  "Commissioned work",
-                   "note":  ""
+                   "note":  "",
+                   "review_short":  "\"Fleur Rose saw what our practice had been waiting for without even knowing it. He created a unique work for Réuni Smiles, conceived for our wall and our story, and guided us with rare attentiveness and rigor, from the first idea to the museum cartel.\n\nHe turns emotions into art: we are living proof.\n\nWe — our teams, our patients, our partners — are deeply moved and completely fulfilled.\"",
+                   "review_long":  "A work that gave a soul to our practice!\n\nThere are encounters that change the way you look at a place you thought you knew by heart. Meeting the artist Fleur Rose is one of them.\n\nIt all began with a glance. Walking into Réuni Smiles, Fleur Rose saw what we could no longer see: a refined practice that did not yet tell our story. He did not offer us a painting. He offered us a work conceived for this wall, for this light, for the identity we have been building since day one. A one-of-a-kind piece, impossible to find anywhere else, that exists only because we exist.\n\nFrom the very first conversation to the hanging, I was guided at every step with rare elegance. Fleur Rose listens before creating. He asks the right questions, translates values into texture and color, and makes clear what could have seemed intimidating, from artistic direction down to the most practical details.\n\nI never had to carry this project: he carried it for us, with constant dedication and singular care down to the smallest detail, from exceptional framing to the certificate of authenticity and a museum-grade cartel.\n\nFleur Rose says his craft is turning emotions into art. I know no truer definition of what we received. There is an intensity in these canvases, a sincerity, almost a quiet modesty, that strikes at first sight. \"There are nights inside them,\" he told me before handing them over. You can feel it. He did not try to please; he tried to be true, and that is precisely why his work moves so deeply.\n\nToday, these works are part of our home. They welcome our patients, accompany our teams, and give the practice the presence and serenity we had hoped for without knowing how to name it. I am deeply happy with what we have, and proud to be among those who trusted Fleur Rose.\n\nHe has that rare gift of bringing people together, inspiring them, and making them believe in what he creates. His name will go far. To anyone hesitating to bring art into their living or working space: do it with him.",
+                   "review_author":  "Dr Clément Baille — Dental Surgeon, Collector, Co-founder of Réuni Smiles"
                },
         "fr":  {
                    "tech":  "Diptyque, deux toiles · commande pour Réuni Smiles",
@@ -24,7 +27,10 @@
                    "cadre":  "Dimensions des toiles, hors espacement et encadrement",
                    "envoi":  "Réuni Smiles",
                    "ship":  "Œuvre de commande",
-                   "note":  ""
+                   "note":  "",
+                   "review_short":  "« Fleur Rose a vu ce que notre cabinet attendait sans le savoir. Il a créé pour Réuni Smiles une œuvre unique, pensée pour notre mur et notre histoire, et nous a accompagnés avec une écoute et une exigence rares, de la première idée jusqu’au cartel.\n\nIl transforme les émotions en art : nous en sommes la preuve.\n\nNous — nos équipes, nos patients, nos partenaires — sommes profondément touchés, pleinement comblés. »",
+                   "review_long":  "Une œuvre qui a donné une âme à notre cabinet !\n\nIl y a des rencontres qui changent la façon dont on regarde un lieu que l’on croyait connaître par cœur. Celle avec l’artiste Fleur Rose en fait partie.\n\nTout est parti d’un regard. En entrant chez Réuni Smiles, Fleur Rose a vu ce que nous ne voyions plus : un cabinet soigné, mais qui ne racontait pas encore notre histoire. Il ne nous a pas proposé un tableau. Il nous a proposé une œuvre pensée pour ce mur, pour cette lumière, pour l’identité que nous construisons depuis le premier jour. Une pièce unique, introuvable ailleurs, qui n’existe que parce que nous existons.\n\nDe la première conversation jusqu’à l’accrochage, j’ai été guidé à chaque étape avec une élégance rare. Fleur Rose écoute avant de créer. Il pose les bonnes questions, traduit des valeurs en matière et en couleur, et rend limpide ce qui aurait pu paraître intimidant, de la direction artistique jusqu’aux questions les plus pratiques.\n\nJe n’ai jamais eu à porter ce projet : il l’a porté pour nous, avec une exigence de chaque instant et un soin unique jusque dans le moindre détail, de l’encadrement d’exception au certificat d’authenticité et au cartel digne d’un musée.\n\nFleur Rose dit que son métier consiste à transformer des émotions en art. Je ne connais pas de définition plus juste de ce que nous avons reçu. Il y a dans ces toiles une intensité, une sincérité, presque une pudeur, qui saisissent dès le premier regard. « Il y a des nuits dedans », m’a-t-il confié avant de nous les remettre. On le sent. Il n’a pas cherché à plaire, il a cherché à être vrai, et c’est précisément pour cela que son travail touche autant.\n\nAujourd’hui, ces œuvres font partie de notre maison. Elles accueillent nos patients, accompagnent nos équipes et donnent au cabinet la présence et la sérénité que nous espérions sans savoir les nommer. Je suis profondément heureux de ce que j’ai, et fier d’avoir fait partie de ceux qui ont fait confiance à Fleur Rose.\n\nIl a ce talent rare de fédérer, d’inspirer et de faire croire les gens en ce qu’il crée. Son nom ira loin. À tous ceux qui hésitent à faire entrer l’art dans leur lieu de vie ou de travail : faites-le avec lui.",
+                   "review_author":  "Dr Clément Baille — Chirurgien-dentiste, Collectionneur, Cofondateur de Réuni Smiles"
                },
         "showPrice":  false,
         "slug":  "autoportrait"

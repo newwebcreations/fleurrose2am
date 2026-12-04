@@ -18,8 +18,11 @@
   <meta property="og:description" content="Original works by Fleur Rose. Directly from the artist: write to hello@fleurrose2am.com.">
   <meta property="og:url" content="https://www.fleurrose2am.com/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://www.fleurrose2am.com/img/uploads/ascension-front.jpg">
+  <meta property="og:image" content="https://www.fleurrose2am.com/img/og-reuni-smiles-2026.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.fleurrose2am.com/img/og-reuni-smiles-2026.jpg">
   
   <meta name="theme-color" content="#0E0E10">
     <link rel="preload" href="fonts/PermanentMarker-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -223,6 +226,10 @@
             
           </div>
           <p id="modal-note" class="font-hand" style="margin:0; font-size:clamp(19px, 2.1vw, 26px); line-height:1.35; color:#C9C6BE; font-weight:700;"></p>
+          <blockquote id="modal-review-box" style="display:none; margin:0; padding:18px 20px; border-left:2px solid #FF8FC7; background:#141417;">
+            <p id="modal-review-text" style="margin:0; font-size:15px; line-height:1.7; color:#E2DFD8; white-space:pre-line;"></p>
+            <footer id="modal-review-author" class="font-mono" style="margin-top:12px; font-size:11px; letter-spacing:0.08em; color:#FF8FC7;"></footer>
+          </blockquote>
           <div id="modal-price" class="font-marker" style="font-size:clamp(36px, 5vw, 72px); line-height:1;">1 850 €</div>
           <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
             <a id="modal-inquire-btn" href="mailto:hello@fleurrose2am.com" style="background:#F3F1EC; color:#0E0E10; padding:16px 28px; font-weight:600; font-size:15px; cursor:pointer; text-decoration:none;">Acquire / inquire &rarr;</a>
@@ -329,6 +336,12 @@
                     ${info.tech}<br>${info.dim} · ${w.annee}
                   </div>
                   ${w.showPrice !== false ? `<div class="font-marker" style="font-size:clamp(22px, 2.2vw, 30px); margin-top:8px;">${info.prix}</div>` : ''}
+                  ${info.review_short ? `
+                    <blockquote style="margin:20px 0 0; padding:16px 20px; border-left:2px solid #FF8FC7; background:#141417; max-width:72ch;">
+                      <p style="margin:0; font-size:clamp(15px, 1.35vw, 17px); line-height:1.65; color:#E2DFD8; white-space:pre-line;">${info.review_short}</p>
+                      <footer class="font-mono" style="margin-top:10px; font-size:11px; letter-spacing:0.08em; color:#FF8FC7;">${info.review_author || ''} · <span style="color:#8E8C86;">${lang === 'fr' ? 'Cliquer sur l’œuvre pour lire la suite et agrandir' : 'Click artwork to enlarge &amp; read full review'}</span></footer>
+                    </blockquote>
+                  ` : ''}
                 </div>
               </div>
             </div>
@@ -367,6 +380,16 @@
       `;
 
       document.getElementById('modal-note').textContent = info.note || '';
+      const reviewBox = document.getElementById('modal-review-box');
+      if (reviewBox) {
+        if (info.review_long) {
+          document.getElementById('modal-review-text').textContent = info.review_long;
+          document.getElementById('modal-review-author').textContent = info.review_author || '';
+          reviewBox.style.display = 'block';
+        } else {
+          reviewBox.style.display = 'none';
+        }
+      }
       const modalPriceEl = document.getElementById('modal-price');
       if (w.showPrice !== false) {
         modalPriceEl.textContent = info.prix;
